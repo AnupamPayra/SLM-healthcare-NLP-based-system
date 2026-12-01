@@ -1,0 +1,90 @@
+# =========================
+# Python & Environments
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+venv/
+.venv/
+env/
+
+# =========================
+# Environment Variables / Secrets (e.g., HF_TOKEN)
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+
+# =========================
+# Testing / Coverage
+# =========================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# =========================
+# Database
+# =========================
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# ML / LLM Weights & Experiments
+# =========================
+mlruns/
+mlartifacts/
+wandb/
+runs/
+checkpoints/
+models/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.gguf
+
+# =========================
+# Raw Datasets & Hugging Face Cache
+# (Do NOT ignore data/curated/ — keep your 100-item test set in Git)
+# =========================
+data/raw/
+.cache/
+*.parquet
+*.arrow
+*.zip
+*.tar.gz
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini

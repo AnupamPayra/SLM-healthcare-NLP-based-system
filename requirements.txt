@@ -1,0 +1,14 @@
+pandas
+scikit-learn
+datasets
+textstat
+matplotlib
+
+
+torch
+transformers
+accelerate
+peft
+trl
+bitsandbytes
+huggingface_hub
