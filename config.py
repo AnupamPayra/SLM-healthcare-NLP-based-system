@@ -11,9 +11,9 @@ RANDOM_SEED = 42
 
 
 # Datasets
-MEDAL_TRAIN_SAMPLES = 6000
+MEDAL_TRAIN_SAMPLES = 8000
 MEDAL_TEST_SAMPLES = 500 # which means 1 correct prediction increases accuracy by (1/500)*100 = 0.2%
-MEDAL_VAL_SAMPLES = 500
+MEDAL_VALID_SAMPLES = 500 # which means 1 correct prediction increases accuracy by (1/500)*100 = 0.2%
 
 
 # Thresholds for evaluation metrics

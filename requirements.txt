@@ -12,3 +12,5 @@ peft
 trl
 bitsandbytes
 huggingface_hub
+fastapi
+uvicorn

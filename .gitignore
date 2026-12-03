@@ -8,7 +8,7 @@ __pycache__/
 *.egg-info/
 dist/
 build/
-
+README.md
 venv/
 .venv/
 env/
