@@ -52,40 +52,5 @@ Health Care SLM/
     └── evaluate_curated.py             # Summarize Kaggle CSV + score custom_test_100
 ```
 
----
-
-## Quickstart
-
-### 1. Place Trained Adapter & Predictions
-1. Unzip `qwen_1.5b_medal_lora.zip` into `models/` (or `models/qwen_1.5b_medal_lora/`).
-2. Copy `all_test_predictions.csv` into `outputs/all_test_predictions.csv`.
-
-### 2. Install Dependencies
-```bash
-pip install -r requirements.txt
-```
-
-### 3. Verify Data Contamination & Score Evaluation Sets
-```bash
-python src/check_contamination.py
-python src/evaluate_curated.py
-```
-
-### 4. Run the FastAPI Testing App
-```bash
-uvicorn app:app --host 127.0.0.1 --port 8000
-```
-- Open **http://127.0.0.1:8000** for the interactive browser test page (with sample buttons).
-- Open **http://127.0.0.1:8000/docs** for interactive Swagger API testing (`POST /predict`).
-
-Example `curl` request:
-```bash
-curl -X POST http://127.0.0.1:8000/predict \
-  -H "Content-Type: application/json" \
-  -d "{\"context\": \"CT pulmonary angiography confirmed bilateral PE with right ventricular strain.\", \"abbreviation\": \"PE\"}"
-```
-
----
-
 ## Safety Disclaimer
 This model is built strictly for **educational and research evaluation** on medical abbreviation disambiguation. It must **not** be used for clinical diagnosis, prescribing, or patient care decisions.
